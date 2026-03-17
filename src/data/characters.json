@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Bruce Wayne",
+    "alias": "Batman",
+    "description": "Billionaire industrialist and notorious playboy by day, vigilante crime fighter by night. After witnessing the murder of his parents as a child, Bruce Wayne trained himself physically and intellectually to become the Batman, a costumed vigilante operating in Gotham City.",
+    "imageAlt": "Bruce Wayne as Batman"
+  },
+  {
+    "name": "Dick Grayson",
+    "alias": "Robin",
+    "description": "Originally a circus acrobat, Dick Grayson became Bruce Wayne's ward after his parents were murdered. Trained by Batman, he fights crime as Robin, the Dark Knight's loyal and agile sidekick. Over time, he grows into a hero in his own right.",
+    "imageAlt": "Dick Grayson as Robin"
+  },
+  {
+    "name": "Alfred Pennyworth",
+    "alias": "Butler and Confidant",
+    "description": "A former British intelligence agent and trained medic, Alfred serves as Bruce Wayne's loyal butler, confidant, and surrogate father figure. He assists Batman in his crime-fighting activities, providing tactical support, medical assistance, and sage advice.",
+    "imageAlt": "Alfred Pennyworth"
+  },
+  {
+    "name": "James Gordon",
+    "alias": "Commissioner of GCPD",
+    "description": "One of the few honest cops in Gotham City, James Gordon rose through the ranks to become Commissioner of the Gotham City Police Department. He is one of Batman's most trusted allies, often providing him with information and support in his war on crime.",
+    "imageAlt": "Commissioner James Gordon"
+  },
+  {
+    "name": "Lucius Fox",
+    "alias": "Wayne Enterprises Executive",
+    "description": "An executive at Wayne Enterprises with a strong moral compass, Lucius Fox provides Bruce Wayne with cutting-edge technology and equipment to support his activities as Batman. He is instrumental in developing the Batmobile, suits, and surveillance tools.",
+    "imageAlt": "Lucius Fox"
+  },
+  {
+    "name": "Rachel Dawes",
+    "alias": "Assistant District Attorney",
+    "description": "Rachel Dawes is Bruce Wayne's childhood friend and love interest. As an Assistant District Attorney in Gotham, she fights corruption within the legal system and inspires Bruce to believe in lawful justice over vigilantism.",
+    "imageAlt": "Rachel Dawes"
+  }
+]

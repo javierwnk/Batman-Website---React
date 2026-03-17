@@ -1,0 +1,36 @@
+.historyCard {
+    background-color: #1e1e1e;
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.information {
+    width: 44vw;
+    padding: 2vh;
+    float: left;
+}
+
+.historyCard .image {
+    width: 44vw;
+    float: right;
+    padding: 2vh;
+}
+
+.information h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #ffcc00;
+    line-height: 1.6;
+}
+
+.information p {
+    color: #fff;
+    line-height: 1.6;
+}
+
+.image img{
+    width: 100%;
+    object-fit: contain;
+}

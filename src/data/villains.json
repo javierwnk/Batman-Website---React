@@ -1,0 +1,20 @@
+[
+  {
+    "name": "The Joker",
+    "alias": "Clown Prince of Crime",
+    "description": "Batman's archenemy and the embodiment of chaos. The Joker is a homicidal maniac with a clown-like appearance and a sadistic sense of humor. His origin and true identity remain largely unknown, adding to his mystique and unpredictability.",
+    "imageAlt": "The Joker"
+  },
+  {
+    "name": "Edward Nigma",
+    "alias": "The Riddler",
+    "description": "A criminal mastermind obsessed with riddles, puzzles, and games. The Riddler commits crimes that are accompanied by complex clues for Batman to solve, driven by his compulsion to prove his intellectual superiority.",
+    "imageAlt": "The Riddler"
+  },
+  {
+    "name": "Dr. Victor Fries",
+    "alias": "Mr. Freeze",
+    "description": "A tragic villain who became dependent on a cryogenic suit after an accident while attempting to cure his terminally ill wife. Mr. Freeze commits crimes using his freeze gun and other ice-based technology, often to fund his research to save his cryogenically frozen wife.",
+    "imageAlt": "Mr. Freeze"
+  }
+]

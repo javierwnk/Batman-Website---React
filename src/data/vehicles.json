@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Batmobile",
+    "description": "A heavily armored tactical vehicle equipped with high-speed performance, weapons, stealth mode, and advanced navigation systems. It serves as Batman's primary mode of ground transport.",
+    "capabilities": "High-speed pursuit, combat readiness, advanced tech integration",
+    "altImage": "1989 Batmobile with sleek black design"
+  },
+  {
+    "name": "Batpod",
+    "description": "A sleek motorcycle-like escape vehicle that detaches from the Batmobile. It is designed for speed, agility, and maneuverability in tight urban environments.",
+    "capabilities": "High agility, precision turns, mounted weapons system",
+    "altImage": "The Batpod motorcycle from The Dark Knight"
+  },
+    {
+    "name": "Batplane",
+    "description": "A high-tech aerial vehicle used for rapid aerial transport and tactical support. It features vertical takeoff, stealth capabilities, and mounted weaponry.",
+    "capabilities": "Aerial mobility, vertical takeoff, stealth flight, air support",
+    "altImage": "Batman’s Batplane hovering over Gotham in The Dark Knight Rises"
+    }
+]

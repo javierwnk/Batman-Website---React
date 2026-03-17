@@ -1,0 +1,8 @@
+.sectionHeading {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #ffcc00;
+    border-bottom: 2px solid #ffcc00;
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}

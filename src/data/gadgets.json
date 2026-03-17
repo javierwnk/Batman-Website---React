@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Batarang",
+    "description": "Bat-shaped throwing weapons that serve as non-lethal projectiles. They come in various forms including explosive, electric, and remote-controlled versions.",
+    "capabilities": "Precision targeting, non-lethal incapacitation, versatile attack options",
+    "altImage": "Close-up of a Batarang"
+  },
+  {
+    "name": "Grapnel Gun",
+    "description": "A hand-held device that fires a strong cable and grappling hook, allowing Batman to scale buildings, swing between structures, and make quick escapes.",
+    "capabilities": "Rapid vertical mobility, tactical positioning, quick extraction",
+    "altImage": "Replica of Batman's Grapnel Gun from Arkham Origins"
+  },
+  {
+    "name": "Utility Belt",
+    "description": "Batman's most iconic accessory, the utility belt contains various compartments filled with crime-fighting tools and gadgets that Batman might need in the field.",
+    "capabilities": "Storage for multiple gadgets, quick access to essential tools, customizable loadout",
+    "altImage": "Batman’s utility belt with various gadgets displayed"
+  }
+]

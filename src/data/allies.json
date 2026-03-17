@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Dick Grayson",
+    "alias": "Nightwing (formerly Robin)",
+    "description": "The original Robin and Batman's first sidekick. After his parents were murdered, Bruce Wayne took Dick in as his ward. He later outgrew the Robin identity and became the independent hero Nightwing, protecting the city of Blüdhaven.",
+    "imageAlt": "Nightwing in a black and blue suit ready for combat"
+  },
+  {
+    "name": "Tim Drake",
+    "alias": "Red Robin (formerly Robin)",
+    "description": "The third Robin, Tim Drake deduced Batman's secret identity through his detective skills. Highly intelligent and strategic, Tim eventually adopted the identity of Red Robin, operating both independently and alongside Batman.",
+    "imageAlt": "Red Robin wearing a red and black suit, holding a bo staff"
+  },
+  {
+    "name": "Damian Wayne",
+    "alias": "Robin",
+    "description": "The biological son of Bruce Wayne and Talia al Ghul, raised by the League of Assassins. Damian is a skilled fighter with a fierce attitude and a strong desire to prove himself as Robin under his father's guidance.",
+    "imageAlt": "Robin in a black and red suit with a hood, wielding a katana"
+  }
+]

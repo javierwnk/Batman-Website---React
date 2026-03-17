@@ -1,0 +1,16 @@
+.pageTitle {
+    text-align: center;
+}
+
+
+.pageTitle h2 {
+    color: #ffcc00;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+}
+
+.pageTitle p {
+    color: #fff;
+    line-height: 1.6;
+}

@@ -1,0 +1,15 @@
+.navButtons {
+   background-color: transparent;
+   color: #fff;
+   border: 0;
+   margin: 1vh 1.5vw;
+   font-weight: 700;
+   padding: 1vh;
+   cursor: pointer;
+   transition: ease-in-out 0.3s;
+}
+
+.navButtons:hover {
+    color: #ffcc00;
+    border-bottom: 4px solid #ffcc00;
+}
